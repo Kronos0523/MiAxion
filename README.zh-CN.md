@@ -1,14 +1,18 @@
 ![MiAxion](images/banner.png)
 
-![TEST 0.3.0](images/build.svg) ![WINDOWS x64](images/os.svg) ![BRIDGE 5 platforms](images/bridge.svg) ![KNOWLEDGE 7 collections](images/packs.svg)
+![TEST 0.3.1](images/build.svg) ![WINDOWS x64](images/os.svg) ![BRIDGE 5 platforms](images/bridge.svg) ![KNOWLEDGE 7 collections](images/packs.svg)
 
-简体中文 · [English](README.md) · [发布与下载](https://github.com/Kronos0523/MiAxion/releases/tag/v0.3.0) · [安装与升级](docs/QUICKSTART.zh-CN.md) · [反馈问题](https://github.com/Kronos0523/MiAxion/issues)
+简体中文 · [English](README.md) · [发布与下载](https://github.com/Kronos0523/MiAxion/releases/tag/v0.3.1) · [安装与升级](docs/QUICKSTART.zh-CN.md) · [反馈问题](https://github.com/Kronos0523/MiAxion/issues)
 
 MiAxion 是面向 Minecraft 整合包玩家的 AI 助手。导入知识包就能查攻略、看出处、接着追问。连接游戏后，还能按当前配方核对背包缺料，用语音施法，或和绑定了独立音色的女仆聊天。
 
 [玩法实验室](#play) · [平台选型](#mods) · [角色与语音](#voices) · [外部工具](#tools) · [开发者接入](#dev) · [接口实例](#wire) · [排障](#fix)
 
-**[下载 0.3.0 测试版 · Windows x64](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.0/MiAxion-0.3.0-test-win-x64.zip)** · [选择组件](docs/DOWNLOADS.zh-CN.md) · [升级指南](docs/UPGRADE.zh-CN.md) · [SHA-256](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.0/SHA256SUMS.txt)
+**[下载 0.3.1 热修版 · Windows x64](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.1/MiAxion-0.3.1-test-win-x64.zip)** · [选择组件](docs/DOWNLOADS.zh-CN.md) · [升级指南](docs/UPGRADE.zh-CN.md) · [SHA-256](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.1/SHA256SUMS.txt)
+
+**0.3.1 热键修复**　修改语音热键后立即生效，改键期间暂停监听，保存或取消后恢复。已使用 0.3.0 的玩家只需更新客户端。
+
+扩展与知识包沿用 [0.3.0 校验清单](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.0/SHA256SUMS.txt)
 
 [游戏桥接与附属](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.0/MiAXion-JAR-collection.zip) · [SillyTavern](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.0/sillytavern-miaxion-0.3.0.zip) · [产线计算 MCP](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.0/factory-flow-mcp-0.2.1-win-x64.zip)
 
@@ -187,7 +191,7 @@ MiAxion 是面向 Minecraft 整合包玩家的 AI 助手。导入知识包就能
 
 ## 第一次下载
 
-首次安装请完整解压 [MiAxion-0.3.0-test-win-x64.zip](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.0/MiAxion-0.3.0-test-win-x64.zip)，打开 `MiAxion/client/MiAxion.exe`。升级前请先看[备份与回退](docs/UPGRADE.zh-CN.md)。请自行配置模型服务，在线服务可能收费，检索片段可能发送给所选模型。
+首次安装请完整解压 [MiAxion-0.3.1-test-win-x64.zip](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.1/MiAxion-0.3.1-test-win-x64.zip)，打开 `MiAxion/client/MiAxion.exe`。升级前请先看[备份与回退](docs/UPGRADE.zh-CN.md)。请自行配置模型服务，在线服务可能收费，检索片段可能发送给所选模型。
 
 <details>
 <summary>旧版知识包下载（0.2.0 / 0.2.71）</summary>
@@ -338,7 +342,7 @@ MiAxion 是面向 Minecraft 整合包玩家的 AI 助手。导入知识包就能
 
 ### 先把版本对齐
 
-**公开代码仍是首次发布时的快照。** 0.3.0 是下载包版本。当前 [SDK 源码](components/public-contracts/src/mod/bridge-extension-api/) 对应[清单](components/public-contracts/docs/source-map.json)中的 `3aa5af2b`。五个 0.3.0 基础 JAR 都能找到 `ClientActionAudioOutput`、`ContainerStockSource` 和 `RecipeWorkstations`，该公开 SDK 没有这三个类型。新项目先避开这些依赖。类名相同也要另外验证签名和运行行为。
+**公开代码仍是首次发布时的快照。** 0.3.1 客户端沿用 0.3.0 桥接合集。当前 [SDK 源码](components/public-contracts/src/mod/bridge-extension-api/) 对应[清单](components/public-contracts/docs/source-map.json)中的 `3aa5af2b`。五个 0.3.0 基础 JAR 都能找到 `ClientActionAudioOutput`、`ContainerStockSource` 和 `RecipeWorkstations`，该公开 SDK 没有这三个类型。新项目先避开这些依赖。类名相同也要另外验证签名和运行行为。
 
 | 版本标识 | 在哪里用 |
 |---|---|

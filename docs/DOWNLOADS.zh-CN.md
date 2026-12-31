@@ -1,11 +1,15 @@
-# [MiAxion 0.3.0 测试版](https://github.com/Kronos0523/MiAxion/releases/tag/v0.3.0) · 下载指南
+# [MiAxion 0.3.1 热修版](https://github.com/Kronos0523/MiAxion/releases/tag/v0.3.1) · 下载指南
 
 [首次使用](QUICKSTART.zh-CN.md) · [备份与回退](UPGRADE.zh-CN.md)
 
 
-**首次下载请选 [MiAxion-0.3.0-test-win-x64.zip](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.0/MiAxion-0.3.0-test-win-x64.zip)（63.33 MiB）。** 配置模型即可开始聊天，其余附件按玩法选装。
+**首次下载请选 [MiAxion-0.3.1-test-win-x64.zip](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.1/MiAxion-0.3.1-test-win-x64.zip)（67.71 MiB）。** 配置模型即可开始聊天，其余附件按玩法选装。
 
-## 这次更新了什么
+**0.3.1 热键修复**　修改语音热键后立即生效，改键期间暂停监听，保存或取消后恢复。已使用 0.3.0 的玩家只需更新客户端。
+
+扩展与知识包沿用 [0.3.0 校验清单](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.0/SHA256SUMS.txt)
+
+## 0.3.0 主要功能
 
 - 七套 R2 知识合集更新资料关联与章节检索，支持结合游戏配方、背包和人物状态继续追问。
 - 角色设置支持从音色管理返回草稿，试听时显示准备、合成和播放进度。
@@ -13,7 +17,7 @@
 
 ## 安装与升级
 
-桌面聊天先取主包并配置模型服务。主程序未签名，请按文件名比对 [SHA256SUMS.txt](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.0/SHA256SUMS.txt)。完整解压进入 MiAxion 目录，保留运行库和 miaxionctl.exe。
+桌面聊天先取主包并配置模型服务。主程序未签名，请按文件名比对 [SHA256SUMS.txt](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.1/SHA256SUMS.txt)。完整解压进入 MiAxion 目录，保留运行库和 miaxionctl.exe。
 
 **已有用户先看这里**。升级上一版便携客户端时，退出程序及调用它的服务，备份整个目录并将旧目录改名。把新版解压到原绝对路径，保持同一 Windows 用户，首次启动前将旧 client/data-avalonia 整个目录连同隐藏文件复制回原位置。旧版只有 client/data 时请保留备份，跨格式迁移尚未确认。回退时另存新增数据，再恢复完整旧目录与旧模组。
 
@@ -23,7 +27,7 @@
 
 | 用途 | 文件 | MiB |
 |---|---|---:|
-| Windows 主程序，首次使用先选它 | [MiAxion-0.3.0-test-win-x64.zip](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.0/MiAxion-0.3.0-test-win-x64.zip) | 63.33 |
+| Windows 主程序，首次使用先选它 | [MiAxion-0.3.1-test-win-x64.zip](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.1/MiAxion-0.3.1-test-win-x64.zip) | 67.71 |
 | 本地产线计算 | [factory-flow-mcp-0.2.1-win-x64.zip](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.0/factory-flow-mcp-0.2.1-win-x64.zip) | 34.4 |
 | 游戏联动，按平台选装 | [MiAXion-JAR-collection.zip](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.0/MiAXion-JAR-collection.zip) | 42.93 |
 | 酒馆只读接入 | [sillytavern-miaxion-0.3.0.zip](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.0/sillytavern-miaxion-0.3.0.zip) | 0.01 |

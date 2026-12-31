@@ -1,14 +1,18 @@
 ![MiAxion](images/banner.png)
 
-![TEST 0.3.0](images/build.svg) ![WINDOWS x64](images/os.svg) ![BRIDGE 5 platforms](images/bridge.svg) ![KNOWLEDGE 7 collections](images/packs.svg)
+![TEST 0.3.1](images/build.svg) ![WINDOWS x64](images/os.svg) ![BRIDGE 5 platforms](images/bridge.svg) ![KNOWLEDGE 7 collections](images/packs.svg)
 
-**[简体中文](README.zh-CN.md)** · [Downloads](https://github.com/Kronos0523/MiAxion/releases/tag/v0.3.0) · [Installation guide in Chinese](docs/QUICKSTART.zh-CN.md) · [Report an issue](https://github.com/Kronos0523/MiAxion/issues)
+**[简体中文](README.zh-CN.md)** · [Downloads](https://github.com/Kronos0523/MiAxion/releases/tag/v0.3.1) · [Installation guide in Chinese](docs/QUICKSTART.zh-CN.md) · [Report an issue](https://github.com/Kronos0523/MiAxion/issues)
 
 An AI assistant for modded Minecraft. Ask about modpack guides, check recipes against your inventory, and talk to in-game characters by voice.
 
 [Try it in game](#play) · [Loader matrix](#mods) · [Characters & speech](#voices) · [External tools](#tools) · [Build an add-on](#dev) · [Protocol examples](#wire) · [Troubleshooting](#fix)
 
-**[Download 0.3.0 beta · Windows x64](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.0/MiAxion-0.3.0-test-win-x64.zip)** · [Package guide](docs/DOWNLOADS.zh-CN.md) · [Upgrade guide](docs/UPGRADE.zh-CN.md) · [SHA-256](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.0/SHA256SUMS.txt)
+**[Download 0.3.1 hotfix · Windows x64](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.1/MiAxion-0.3.1-test-win-x64.zip)** · [Package guide](docs/DOWNLOADS.zh-CN.md) · [Upgrade guide](docs/UPGRADE.zh-CN.md) · [SHA-256](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.1/SHA256SUMS.txt)
+
+**0.3.1 hotfix**　Voice hotkey changes take effect immediately. Listening pauses during rebinding and resumes on save or cancel. Upgrading from 0.3.0? Update only the desktop client.
+
+Extensions and knowledge packs · [0.3.0 checksums](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.0/SHA256SUMS.txt)
 
 [Bridge & add-ons](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.0/MiAXion-JAR-collection.zip) · [SillyTavern](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.0/sillytavern-miaxion-0.3.0.zip) · [Factory Flow MCP](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.0/factory-flow-mcp-0.2.1-win-x64.zip)
 
@@ -185,7 +189,7 @@ The assistant also suggested manual crafting was possible. The test confirmed on
 
 ## Get started
 
-Extract [MiAxion-0.3.0-test-win-x64.zip](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.0/MiAxion-0.3.0-test-win-x64.zip) and run `MiAxion/client/MiAxion.exe`. Back up your installation before upgrading. Migration from legacy `client/data` is unverified. Configure your own model service. Providers may charge for requests and receive retrieved passages.
+Extract [MiAxion-0.3.1-test-win-x64.zip](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.1/MiAxion-0.3.1-test-win-x64.zip) and run `MiAxion/client/MiAxion.exe`. Back up your installation before upgrading. Migration from legacy `client/data` is unverified. Configure your own model service. Providers may charge for requests and receive retrieved passages.
 
 <details>
 <summary>Legacy knowledge downloads (0.2.0 / 0.2.71)</summary>
@@ -336,7 +340,7 @@ This assumes no buffers, random yields or downtime. The calculator works on supp
 
 ### Know which revision you are building against
 
-**The public code is still the first release snapshot.** The download version is 0.3.0. The [SDK sources](components/public-contracts/src/mod/bridge-extension-api/) map to `3aa5af2b` in the [source manifest](components/public-contracts/docs/source-map.json). All five 0.3.0 base JARs contain `ClientActionAudioOutput`, `ContainerStockSource` and `RecipeWorkstations`. The published SDK lacks these types. Avoid depending on them for now. Matching names still require signature and runtime checks.
+**The public code is still the first release snapshot.** The 0.3.1 client uses the 0.3.0 Bridge collection. The [SDK sources](components/public-contracts/src/mod/bridge-extension-api/) map to `3aa5af2b` in the [source manifest](components/public-contracts/docs/source-map.json). All five 0.3.0 base JARs contain `ClientActionAudioOutput`, `ContainerStockSource` and `RecipeWorkstations`. The published SDK lacks these types. Avoid depending on them for now. Matching names still require signature and runtime checks.
 
 | Identifier | Where it applies |
 |---|---|
