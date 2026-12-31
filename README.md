@@ -1,140 +1,141 @@
-# MiAxion
+![MiAxion](images/banner.png)
 
-**[简体中文 / Chinese](README.zh-CN.md)** | English | [Support on Afdian](https://afdian.com/a/MiAxion)
+![TEST 0.3.0](images/build.svg) ![WINDOWS x64](images/os.svg) ![BRIDGE 5 platforms](images/bridge.svg) ![KNOWLEDGE 7 collections](images/packs.svg)
 
-Bring mod knowledge into your conversations. Connect your questions to the world you are playing.
+**[简体中文](README.zh-CN.md)** · [Downloads](https://github.com/Kronos0523/MiAxion/releases/tag/v0.2.71) · [Installation guide in Chinese](docs/QUICKSTART.zh-CN.md) · [Report an issue](https://github.com/Kronos0523/MiAxion/issues)
 
-MiAxion is a desktop AI assistant for Minecraft, built around **knowledge packs**. Import reference material for your mods and modpacks, ask questions, inspect sources, and keep exploring through follow-up questions. Connect the game to add live world information, recipes, machine states, and voice-triggered actions.
+An AI assistant for modded Minecraft. Ask about modpack guides, check recipes against your inventory, and talk to in-game characters by voice.
 
-**[Download 0.2.71](https://github.com/Kronos0523/MiAxion/releases/tag/v0.2.71)** · [Knowledge packs](#available-knowledge-packs) · [Getting started](#getting-started) · [Developer integration](docs/BRIDGE-DEVELOPMENT.zh-CN.md)
+**[Download the current 0.2.71 beta](https://github.com/Kronos0523/MiAxion/releases/tag/v0.2.71)** · [Package guide](docs/DOWNLOADS.zh-CN.md) · [Upgrade guide](docs/UPGRADE.zh-CN.md)
 
-The desktop client runs on **Windows x64**. The release includes .NET/WPF 10.0.13; extract the complete archive and run `client/MiAXion.exe`. ONNX-based retrieval also requires [Microsoft Visual C++ v14 x64](https://aka.ms/vc14/vc_redist.x64.exe). The English overview below links to detailed guides currently written in Chinese.
+> **0.3.0 preview** · The new client, extensions and R2 collections are not yet available for download.
 
-## Knowledge packs: the core of MiAxion
+“What am I missing for this potion?” Look up the recipe in a knowledge pack, then check your character’s stats and inventory in a connected game. Follow up without repeating the item name. Live data depends on the installed adapters and permissions.
 
-Modded Minecraft questions go beyond crafting recipes: *What does this machine do? How does this mechanic work? What should I read next?* Knowledge packs give the assistant searchable reference material to draw on when explaining the content you play with.
-
-- **Choose the knowledge you need.** Import individual packs for selected mods or a collection for a modpack. Filter, enable, disable, and manage packs in batches.
-- **Ask, then follow up.** Start with an unfamiliar item or machine and continue asking about its purpose and requirements without repeating its full name every time.
-- **Inspect the sources.** Expand the reference material attached to an answer to check what the explanation is based on.
-- **Connect reference material with your game.** When a usable mod list is available, pack activation can be adapted to the instance. Bridge queries and JEI/REI add-ons can then provide current game information and instance-specific recipes.
-
-A conversation might begin with **“Look up how the machine in my hand works in the knowledge library,”** continue with **“Check its recipe in this instance,”** and then ask **“What is the nearby machine's current state?”** These are example prompts: the knowledge pack supplies reference material, the recipe add-on supplies recipes, and a supported machine adapter supplies readable state. Each step requires the relevant content and capabilities.
-
-### Available knowledge packs
-
-The new [Chapter of Yuusha 3 collection](https://github.com/Kronos0523/MiAxion/releases/download/v0.2.71/chapter-of-yuusha-3.zip) contains 260 knowledge packs and can be imported as a whole ZIP. Six earlier downloadable files are included in the [0.2.0 Release](https://github.com/Kronos0523/MiAxion/releases/tag/v0.2.0). Choose what fits your game; you do not need every pack.
-
-| Pack | Contents | How to import |
-|---|---|---|
-| [Individual-pack marketplace](https://github.com/Kronos0523/MiAxion/releases/download/v0.2.0/knowledge-packs.zip) | 763 individual packs to choose from | Extract the outer ZIP, then import the packs you want |
-| [ATM10](https://github.com/Kronos0523/MiAxion/releases/download/v0.2.0/atm10.zip) | Chinese reference collection; partial coverage | Import the collection ZIP directly |
-| [BMC2](https://github.com/Kronos0523/MiAxion/releases/download/v0.2.0/bmc2.zip) | Chinese reference collection; partial coverage | Import the collection ZIP directly |
-| [Create-Delight-Remake](https://github.com/Kronos0523/MiAxion/releases/download/v0.2.0/Create-Delight-Remake.zip) | Chinese reference collection; partial coverage | Import the collection ZIP directly |
-| [Vanilla Minecraft — Chinese](https://github.com/Kronos0523/MiAxion/releases/download/v0.2.0/minecraft_zh.zip) | Chinese reference material | Import the collection ZIP directly |
-| [Vanilla Minecraft — English](https://github.com/Kronos0523/MiAxion/releases/download/v0.2.0/minecraft_en.zip) | English reference material | Import the collection ZIP directly |
-
-Pack counts are not mod counts. Coverage varies by content and version, and the two vanilla collections are not line-by-line translations. Modpacks may change recipes; current inventory and machine state still require game queries. See the [pack catalog](docs/DOWNLOADS.zh-CN.md#知识包获取) and [size and SHA-256 for Chapter of Yuusha 3](docs/releases/0.2.71-assets.json), or the [file records for the six v0.2.0 downloads](docs/releases/knowledge-pack-files.json).
-
-Knowledge content is stored locally. If you use an online model, relevant retrieved passages may be sent to the service you configure. See [data use and sharing](docs/DATA-USAGE.zh-CN.md).
-
-## Explore, build, and interact
-
-The prompts below illustrate use cases, rather than recorded test results. Natural-language answers depend on your chosen model; game queries and actions require the matching connection and enabled capabilities.
-
-| Feature | Example | What it provides |
-|---|---|---|
-| World queries | “Find a nearby village.” “Locate this biome.” | Structure and biome lookup, with location, distance, and query scope |
-| Current structure | “What structure am I inside?” | Identification of a loaded structure and supported targets in its covered area |
-| Machine state | “Which machines are nearby?” “What state is this machine in?” | Available state, energy, fluid, or mechanical information from supported adapters |
-| Recipes and materials | “How do I craft this?” “What is it used for?” “What materials am I missing?” | Recipes, uses, crafting trees, and material shortfalls |
-| Player information | “What am I holding?” “How much iron is in my inventory?” | Main/off-hand items, inventory, equipment, and available player/environment information |
-| FTB Quests | “What does this quest require?” | Visible quests, objectives, progress, rewards, and direct prerequisites |
-| Voice casting | Bind your own phrase to an available spell action | Fixed-phrase matching without passing the command through an LLM |
-| Game actions | “Open the quest book.” | Supported interface operations and single game actions |
-
-### World and structure queries
-
-Locate a structure or biome, or inspect the structure you are already standing in. Nearby queries can also report readable container locations and types. Structure observation relies on registered structures, loaded data, and supported target rules; it does not identify every player-built building or generate loot to inspect a chest.
-
-World location, nearby machine/container, and structure queries are subject to local integrated-server access and loaded-area constraints, depending on the operation. They are not guaranteed on remote multiplayer servers.
-
-### Machine state and instance-specific recipes
-
-Use knowledge packs to understand a machine, then query the game for its readable state. Supported adapters may report running, idle, or blocked states and available energy, fluid, or mechanical information. Unreadable or unproven state remains unknown. Fields vary by mod and loader; Create information depends on the applicable adapter, while Mekanism-specific information requires its add-on.
-
-JEI/REI add-ons expose recipes and uses from the running instance, with crafting-tree and material-shortfall queries available in the client. Supported resource types depend on the add-on and native recipe browser. Machine queries do not automatically control machines or calculate production-line throughput, energy efficiency, or upgrade efficiency.
-
-### Quests and game actions
-
-With compatible FTB Quests support, read visible task descriptions, objectives, progress, rewards, and direct dependencies. Quest queries do not submit tasks or claim rewards.
-
-Available actions can open supported interfaces, select hotbar slots, or change perspective. Support is specific to the current action catalog and game conditions. Opening a mod interface does not imply universal closing or switching support, and this is not an automatic movement, combat, or AFK system.
-
-## Voice conversation and voice casting
-
-**Voice conversation:** hold your configured push-to-talk key. A local speech pack transcribes your speech, and your selected model handles the conversation. Replies can be read aloud in segments and stopped at any time. Speech recognition and synthesis run locally; whether the conversation reaches an online model depends on your model configuration.
-
-**Casting mode:** configured phrases match actions directly, **without an LLM**. Give a supported action a phrase you find natural, check its mapping with the test-only option, then use it in-game. Approximate-name assistance in normal conversation does not rewrite casting phrases.
-
-The release includes **Iron’s Spellbooks** and **Ars Nouveau** add-ons for NeoForge 1.21.1. Configure supported spell actions or quick-cast pages according to their capabilities. Casting remains subject to the target mod, equipment, game state, and action requirements; not every spell, page, or version has been tested.
-
-Speech packs are distributed through **[Baidu Netdisk](https://pan.baidu.com/s/1Attd0pmh-a8Bm9AV95nrvg?pwd=9999)**, access code **9999**. See [speech installation and resource usage](docs/SPEECH-PACKS.zh-CN.md) before choosing a tier.
-
-**The Balanced tier includes a built-in voice. The High-quality tier requires a separately imported voice pack before speech playback.** Installing the High-quality runtime alone is not enough.
-
-Voice downloads: **[voice-pack page on Yuque (Chinese)](https://www.yuque.com/baicaigongchang1145haoyuangong/ib3g1e/nwnaga50cazb2v93)**. Voice packs are separate from the speech runtime packs above. Follow the linked instructions to choose a compatible format, then use the corresponding voice-pack or reference-audio import option in the client.
-
-## Keep the conversation going
-
-Follow-up questions can refer to the object you were just discussing. Known game terms, manually configured aliases, and limited approximate-name matching help with unfamiliar mod names. Ambiguous matches may still need clarification, and speech hints depend on backend support.
-
-Past inventory counts and machine readings remain historical snapshots. Ask for a new game query when you need current information.
-
-You can also provide a specific file path or registered document folder for the assistant to read reference material or logs, suggest next steps, and save notes when explicitly requested and enabled. Diagnosis does not automatically edit game files or run repair scripts, and saved notes do not automatically enter the knowledge-pack index.
-
-## Supported platforms
-
-| Minecraft | Loader |
+| What you want to do | Add to the desktop client |
 |---|---|
-| 1.20.1 | Forge |
-| 1.20.1 | Fabric |
-| 1.21.1 | Fabric |
-| 1.21.1 | NeoForge |
-| 26.3 | NeoForge |
+| Ask follow-up questions about a guide | Import one matching knowledge collection as a ZIP |
+| Check inventory, recipes or machine status | Matching Bridge plus JEI, REI or compat as needed |
+| Talk to a maid by voice | Forge 1.20.1 Bridge, Touhou Little Maid, its adapter and a speech pack |
+| Ask about your game in SillyTavern | Paired game, tavern extension and a tool-capable model |
+| Calculate factory throughput | Local Factory Flow MCP plus recipe and machine details |
 
-These are game-side platforms; the desktop release is Windows x64. Available add-ons and actions differ by platform. Check the [Bridge and add-on manifest](docs/releases/0.2.71.zh-CN.md) for actual versions, dependencies, and validation boundaries.
+**Try it**　After configuring a model, ask “How do I give two characters different voices?” The assistant can search the built-in manual. Once paired and in a world, ask “What am I holding?” to check the connection.
 
-## Getting started
+## Gameplay clips
 
-1. **Download the [complete client](https://github.com/Kronos0523/MiAxion/releases/download/v0.2.71/MiAXion-0.2.71-win-x64.zip)**, extract it to a separate folder, and run `client/MiAXion.exe`. Keep `client/app/` (application libraries and bundled runtime), `client/assets/`, and license files; do not copy only the EXE.
-2. **Configure your model service.** Supply the endpoint, model, and credentials required by your provider. Start your local model server first if using one. Basic text conversation does not require a game connection; service costs and network requirements depend on your choice.
-3. **Import knowledge packs for your game.** Use the knowledge library to import and enable the packs you need. Extract the marketplace ZIP first; import the five collection ZIPs directly.
-4. **Connect Minecraft when needed.** Download the [Bridge and add-on collection](https://github.com/Kronos0523/MiAxion/releases/download/v0.2.71/MiAXion-JAR-collection.zip), then install only the JARs matching your instance and desired features. Do not mix loader or Minecraft versions.
-5. **Add speech if you want it.** Get the appropriate speech pack from the Netdisk link above, then configure the tier, devices, and shortcut.
+Earlier builds, recorded in Chinese. Some clips are sped up.
 
-Client, Bridge, add-ons, knowledge packs, and speech packs are managed separately. Updating the client does not require replacing every component.
+**“Would a 1×1 boiler work too?”** A follow-up while building a Create steam boiler.
 
-Detailed guides (Chinese): [Quick start](docs/QUICKSTART.zh-CN.md) · [Model setup](docs/MODEL-SETUP.zh-CN.md) · [Downloads](docs/DOWNLOADS.zh-CN.md) · [Upgrade and rollback](docs/UPGRADE.zh-CN.md) · [FAQ](docs/FAQ.zh-CN.md)
+![Follow-up about boiler size](images/boiler.webp)
 
-## Demos
+**“Check my inventory and write a headline.”** Aya turns the player’s gear and supplies into a news story.
 
-Real screenshots and livestream clips are being prepared, focusing on knowledge retrieval and sources, follow-up questions, world/structure queries, machine state, and voice casting. No public playable demo is linked yet.
+![Aya reports on the inventory](images/reporter.webp)
 
-## Open-source scope
+<details>
+<summary>Watch a voice command open the waypoint menu</summary>
 
-MiAxion publishes selected components: **[SDKs, Java/C# protocol code, and a read-only NeoForge example](components/public-contracts/README.zh-CN.md)**, plus an [integration skill](skills/bridge-mod-integration/SKILL.md). Selected first-party components use MIT; third-party materials retain their own licenses.
+![Open waypoints by voice](images/waypoints.webp)
 
-The full desktop client, model orchestration, memory/retrieval implementation, and full base Bridge implementation are outside this source release. Knowledge content, model weights, speech models, and reference audio have separate terms; they do not inherit the SDK's MIT license.
+</details>
 
-See [build instructions](components/public-contracts/docs/BUILD.zh-CN.md), [third-party notices](components/public-contracts/THIRD-PARTY-NOTICES.md), and [integration guidance](docs/BRIDGE-DEVELOPMENT.zh-CN.md). SDK/protocol JARs are developer libraries, not installable game mods. Linux standalone builds and protocol tests passed for the exported source; Windows standalone builds and the example's in-game behavior remain unverified.
+## What’s new in the 0.3.0 test build
 
-## Limitations and feedback
+### Follow a question from the guide into the game
 
-Model answers can be wrong. Reference coverage, game versions, adapter support, and readable game state affect results. A successful connection or build does not prove every feature works on every modpack. The [0.2.71 release notes](docs/releases/0.2.71.zh-CN.md) describe the actual validation scope.
+Import a knowledge collection as a ZIP. Updated chapter search and links between entries help you explore long guides and distinguish items with similar names. In a supported cultivation pack, you can look up alchemy requirements, then check your character’s current stats against them.
 
-Report problems through [Issues](https://github.com/Kronos0523/MiAxion/issues), with versions and clear reproduction steps. Remove API keys, pairing credentials, and personal information; do not upload your entire `data` directory or chat database. See the [feedback guide](docs/FEEDBACK.zh-CN.md).
+Connect Minecraft to ask about structures, machine status, recipes and item uses. Available data depends on the loader, installed mods and server permissions.
 
-## Support MiAxion
+### Give each character a voice
 
-If MiAxion helps you explore modded Minecraft, you can voluntarily support its continued development, knowledge-pack curation, and mod integration on **[Afdian](https://afdian.com/a/MiAxion)**. Thank you for supporting the project.
+Preview a voice, save it with a character and link the character to a maid in a paired game. You can return from voice management to your draft and see when the engine is preparing, synthesizing or playing audio. Voice commands can also trigger supported spells when the required add-ons, equipment and permissions are in place.
+
+### Choose your extensions
+
+- **Minecraft Bridge** ships 15 JARs across Forge 1.20.1, Fabric 1.20.1 and 1.21.1, and NeoForge 1.21.1 and 26.3. Install one matching Bridge and the add-ons you need. Check the upgrade guide before replacing older cultivation or Mekanism adapters with compat.
+- **SillyTavern** brings authorized read-only game queries into single-character chats using your existing model and character. The model must support function calling.
+- **Factory Flow MCP** calculates theoretical throughput locally from recipe quantities, cycle times and machine counts. Actual output depends on power, supply and bottlenecks.
+
+![SillyTavern and external agent settings](images/tavern.png)
+
+Search the built-in 12-chapter offline manual to jump to a setting, or ask the assistant to look it up. You control pairing, data sharing and actions separately.
+
+## Highlights from recent tests
+
+### 01 · How many tokens does one gameplay question use?
+
+**MiAxion 0.2.322 averaged 97,196 tokens per question** across ten Minecraft questions, each in a fresh chat. This includes input, cached reads and output across every model call for inventory checks, reference searches and recipe lookups.
+
+<details>
+<summary>Compare published usage across different workloads</summary>
+
+| Agent | Mean token usage | Workload |
+|---|---:|---|
+| **MiAxion 0.2.322** | **97,196 / question** | 10 questions in a Forge 1.20.1 cultivation modpack |
+| Pi | 558,885 / task | 30 cross-app MCP tasks |
+| Codex | 664,772 / task | Same MCP suite |
+| OpenCode | 692,195 / task | Same MCP suite |
+| Claude Code | 741,659 / task | Same MCP suite |
+
+[Tensorlake](https://www.tensorlake.ai/blog/best-ai-coding-agents-2026) tested the last four agents with DeepSeek V4 Flash. The workloads, tools and measurement environments differ, so the figures provide scale only. Pricing and cache rates affect actual costs.
+
+</details>
+
+### 02 · Switch maids and pick up the right conversation, in the right voice
+
+In 0.2.327, we tested controlled maid entities with two real voice samples. All 12 switches across a restart matched the intended character, chat and voice.
+
+| Choose a voice | Link the character to a maid |
+|---|---|
+| ![Voice](images/voice.png) | ![Maid](images/maid.png) |
+
+*The settings and library screenshots are from test build 0.2.327.*
+
+### 03 · One ZIP per collection
+
+The cultivation collection brings in 151 packs in one import. All seven collections imported and rebuilt their indexes in separate empty libraries using the 0.3.0 Windows client backend. In-game recipes and state depend on your installed mods.
+
+![Import a knowledge pack](images/knowledge.png)
+
+### What happens when the recipe book draws a blank?
+
+In a test about crafting 骸骨骨粉, searching the recipe book by name returned no matches. MiAxion looked up the output item, found three recipes yielding **64, 9 and 3 units**, then checked their IDs. The player had unlocked none of them.
+
+The assistant also suggested manual crafting was possible. The test confirmed only the unlock flags. Manual crafting still needs an in-game check.
+
+## Get started
+
+Download the [0.2.71 Windows x64 client](https://github.com/Kronos0523/MiAxion/releases/download/v0.2.71/MiAXion-0.2.71-win-x64.zip), extract the full ZIP and run `client/MiAXion.exe`. Configure your own model service. Online providers may charge for requests and receive retrieved knowledge passages.
+
+[Chapter of Yuusha 3](https://github.com/Kronos0523/MiAxion/releases/download/v0.2.71/chapter-of-yuusha-3.zip) · [knowledge-packs](https://github.com/Kronos0523/MiAxion/releases/download/v0.2.0/knowledge-packs.zip) · [atm10](https://github.com/Kronos0523/MiAxion/releases/download/v0.2.0/atm10.zip) · [bmc2](https://github.com/Kronos0523/MiAxion/releases/download/v0.2.0/bmc2.zip) · [Create-Delight-Remake](https://github.com/Kronos0523/MiAxion/releases/download/v0.2.0/Create-Delight-Remake.zip) · [minecraft_zh](https://github.com/Kronos0523/MiAxion/releases/download/v0.2.0/minecraft_zh.zip) · [minecraft_en](https://github.com/Kronos0523/MiAxion/releases/download/v0.2.0/minecraft_en.zip)
+
+### Upcoming R2 collections for 0.3.0
+
+| ZIP | Packs |
+|---|---:|
+| `atm10.zip` | 216 |
+| `bmc2.zip` | 306 |
+| `Chapter-of-Yuusha-3.zip` | 260 |
+| `Create-Delight-Remake.zip` | 319 |
+| `minecraft_en.zip` | 8 |
+| `minecraft_zh.zip` | 14 |
+| `七七和小翔修仙世界0.3.377.40.zip` | 151 |
+
+Gear Feast uses the filename `Create-Delight-Remake.zip`. The seven collections contain 1,274 entries including overlaps. The eight English vanilla volumes retain their original text, evidence and vectors, with updated chapter search hints and indexes.
+
+[Speech packs 1.0.0](https://pan.baidu.com/s/1Attd0pmh-a8Bm9AV95nrvg?pwd=9999) · Code **9999**. Balanced includes a voice. High Quality requires a [compatible voice pack](https://www.yuque.com/baicaigongchang1145haoyuangong/ib3g1e/nwnaga50cazb2v93). Follow each creator’s license and support them on their original page.
+
+## What we plan to work on next
+
+- Improve lookups for similar item names, alternative ingredients and the difference between unlocking a recipe and meeting its crafting requirements.
+- Reduce voice cold-start time and verify maid bindings after reconnecting to a live game.
+- Test more loader, modpack and model combinations based on player reports, prioritizing reproducible gaps in sources and tool calls.
+
+When reporting an issue, include your modpack version, loader, model, question and actual result. Redact credentials and pairing details.
+
+[Developer integration](https://github.com/Kronos0523/MiAxion/blob/main/docs/BRIDGE-DEVELOPMENT.zh-CN.md) · [Support on Afdian](https://afdian.com/a/MiAxion)
+
+Selected SDK, protocol and sample code is public. The full client and base Bridge are distributed as binaries.
