@@ -8,19 +8,19 @@
 
 支持 skill 的工具可读取该目录；调用方式按各工具实际支持为准。无自动发现功能时，直接让 Agent 阅读上述 SKILL.md 及其相对引用。推荐使用本仓库完整 checkout。单独复制时必须同时保留 skill 的 references、agents、所引用的 docs 和 components/public-contracts，并保持相对目录布局；只复制 SKILL.md 或 skill 加本页会缺少源码与构建入口。
 
-## 0.3.0 的兼容边界
+## 0.3.2 的兼容边界
 
 [从脚下方块开始开发](../README.zh-CN.md#dev) · [按操作查看请求和响应](../README.zh-CN.md#wire) · [English walkthrough](../README.md#dev)
 
-对照 [0.3.0 桥接合集](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.0/MiAXion-JAR-collection.zip)和公开 SDK 的 50 个 Java 顶层类型，按 dev.miaxion.bridge 下各 api 包限定名比较，排除内部类。不同加载器包含不同的平台注册类型。下表仅用于识别缺口，不判定二进制兼容性。
+对照 [0.3.2 桥接合集](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.2/MiAXion-JAR-collection.zip)和公开 SDK 的 50 个 Java 顶层类型，按 dev.miaxion.bridge 下各 api 包限定名比较，排除内部类。不同加载器包含不同的平台注册类型。下表仅用于识别缺口，不判定二进制兼容性。
 
 | 平台 | 基础 Bridge | 与公开 SDK 同名 | 额外类型 |
 |---|---|---:|---:|
-| Forge 1.20.1 | 0.1.68 | 42 | 3 |
-| Fabric 1.20.1 | 0.1.38 | 42 | 3 |
-| Fabric 1.21.1 | 0.1.36 | 42 | 3 |
-| NeoForge 1.21.1 | 0.1.41 | 50 | 3 |
-| NeoForge 26.3 | 0.1.24 | 44 | 3 |
+| Forge 1.20.1 | 0.1.69 | 42 | 3 |
+| Fabric 1.20.1 | 0.1.39 | 42 | 3 |
+| Fabric 1.21.1 | 0.1.37 | 42 | 3 |
+| NeoForge 1.21.1 | 0.1.42 | 50 | 3 |
+| NeoForge 26.3 | 0.1.25 | 44 | 3 |
 
 五个平台均包含下列公开源码中缺少的类型。相对包名以 `dev.miaxion.bridge` 为根。
 

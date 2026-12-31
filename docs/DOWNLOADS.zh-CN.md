@@ -1,13 +1,15 @@
-# [MiAxion 0.3.1 热修版](https://github.com/Kronos0523/MiAxion/releases/tag/v0.3.1) · 下载指南
+# [MiAxion 0.3.2 热修版](https://github.com/Kronos0523/MiAxion/releases/tag/v0.3.2) · 下载指南
 
 [首次使用](QUICKSTART.zh-CN.md) · [备份与回退](UPGRADE.zh-CN.md)
 
 
-**首次下载请选 [MiAxion-0.3.1-test-win-x64.zip](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.1/MiAxion-0.3.1-test-win-x64.zip)（67.71 MiB）。** 配置模型即可开始聊天，其余附件按玩法选装。
+**首次下载请选 [MiAxion-0.3.2-test-win-x64.zip](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.2/MiAxion-0.3.2-test-win-x64.zip)（67.72 MiB）。** 配置模型即可开始聊天，其余附件按玩法选装。
 
-**0.3.1 热键修复**　修改语音热键后立即生效，改键期间暂停监听，保存或取消后恢复。已使用 0.3.0 的玩家只需更新客户端。
+**0.3.2 客户端与桥接更新**　修复等待播放导致的朗读超时，改善女仆语音切换和流式预览。游戏联动用户请退出游戏，更新客户端并替换对应平台的基础 Bridge，移出旧版。十个附属、知识包、酒馆扩展、产线工具与语音包无需重装。
 
-扩展与知识包沿用 [0.3.0 校验清单](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.0/SHA256SUMS.txt)
+游戏聊天栏读取默认关闭。在「工具与扩展 → 动作目录 → 读取动作目录」按需启用玩家公开聊天或未开放局域网的本地单人系统与模组消息。显示名与正文可能发送给获授权的模型，请先检查权限。第三方插件改写频道时可能误分类。
+
+酒馆、产线 MCP 与知识包沿用 [0.3.0 校验清单](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.0/SHA256SUMS.txt)
 
 ## 0.3.0 主要功能
 
@@ -17,7 +19,7 @@
 
 ## 安装与升级
 
-桌面聊天先取主包并配置模型服务。主程序未签名，请按文件名比对 [SHA256SUMS.txt](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.1/SHA256SUMS.txt)。完整解压进入 MiAxion 目录，保留运行库和 miaxionctl.exe。
+桌面聊天先取主包并配置模型服务。主程序未签名，请按文件名比对 [SHA256SUMS.txt](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.2/SHA256SUMS.txt)。完整解压进入 MiAxion 目录，保留运行库和 miaxionctl.exe。
 
 **已有用户先看这里**。升级上一版便携客户端时，退出程序及调用它的服务，备份整个目录并将旧目录改名。把新版解压到原绝对路径，保持同一 Windows 用户，首次启动前将旧 client/data-avalonia 整个目录连同隐藏文件复制回原位置。旧版只有 client/data 时请保留备份，跨格式迁移尚未确认。回退时另存新增数据，再恢复完整旧目录与旧模组。
 
@@ -27,9 +29,9 @@
 
 | 用途 | 文件 | MiB |
 |---|---|---:|
-| Windows 主程序，首次使用先选它 | [MiAxion-0.3.1-test-win-x64.zip](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.1/MiAxion-0.3.1-test-win-x64.zip) | 67.71 |
+| Windows 主程序，首次使用先选它 | [MiAxion-0.3.2-test-win-x64.zip](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.2/MiAxion-0.3.2-test-win-x64.zip) | 67.72 |
 | 本地产线计算 | [factory-flow-mcp-0.2.1-win-x64.zip](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.0/factory-flow-mcp-0.2.1-win-x64.zip) | 34.4 |
-| 游戏联动，按平台选装 | [MiAXion-JAR-collection.zip](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.0/MiAXion-JAR-collection.zip) | 42.93 |
+| 游戏联动，按平台选装 | [MiAXion-JAR-collection.zip](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.2/MiAXion-JAR-collection.zip) | 42.99 |
 | 酒馆只读接入 | [sillytavern-miaxion-0.3.0.zip](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.0/sillytavern-miaxion-0.3.0.zip) | 0.01 |
 | ATM10 | [atm10.zip](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.0/atm10.zip) | 152.79 |
 | BMC2 | [bmc2.zip](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.0/bmc2.zip) | 27.02 |
