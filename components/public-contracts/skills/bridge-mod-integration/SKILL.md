@@ -5,7 +5,7 @@ description: Build MiAXion game addons with the public SDK, review registration 
 
 # MiAXion public Bridge integration
 
-This public skill ships with the SDK/protocol candidate. Read [current scope and paths](../../README.zh-CN.md) and [integration contracts](../../docs/INTEGRATION.zh-CN.md) before generating a project. No private coordination folder, Graphify installation or client source is required.
+This skill targets the public SDK snapshot from v0.2.0. Check the target host separately before claiming 0.3.0 compatibility. Read [current scope and paths](../../README.zh-CN.md) and [integration contracts](../../docs/INTEGRATION.zh-CN.md) before generating a project. No private coordination folder, Graphify installation or client source is required.
 
 ## Choose the route
 

@@ -9,6 +9,8 @@ description: 为 MiAxion 开发独立 Minecraft 附属或适配新的 Minecraft�
 
 ## 先确认可用材料
 
+公开 SDK 源自 3aa5af2b，随 v0.2.0 公开。适配 0.3.0 时先查[五平台差异](../../docs/BRIDGE-DEVELOPMENT.zh-CN.md)，分开记录编译、宿主注册和游戏调用结果。
+
 阅读 [公开材料状态](../../docs/BRIDGE-DEVELOPMENT.zh-CN.md) 和实际工作仓库规则。当前 [独立组件源码](../../components/public-contracts/README.zh-CN.md) 包含 SDK、协议与 NeoForge 1.21.1 只读示例；按其 [构建说明](../../components/public-contracts/docs/BUILD.zh-CN.md) 获取本地制品，不能假设已经上传 Maven／NuGet。**基础 Bridge 实现尚未包含**，新平台移植仍需已授权的宿主源码。仅以 checkout 中真实类型、入口和验证结果为依据，不猜测方法签名，不把构建通过当作游戏实测。
 
 公开目录应支持独立使用；不要求访问私有开发仓库、内部交接、Graphify 或作者的电脑。用户另有已授权源码或 SDK 时，先核对其版本和来源，再判断是否足够实施。

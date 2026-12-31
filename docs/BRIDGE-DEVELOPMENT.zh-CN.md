@@ -8,6 +8,28 @@
 
 支持 skill 的工具可读取该目录；调用方式按各工具实际支持为准。无自动发现功能时，直接让 Agent 阅读上述 SKILL.md 及其相对引用。推荐使用本仓库完整 checkout。单独复制时必须同时保留 skill 的 references、agents、所引用的 docs 和 components/public-contracts，并保持相对目录布局；只复制 SKILL.md 或 skill 加本页会缺少源码与构建入口。
 
+## 0.3.0 的兼容边界
+
+[从脚下方块开始开发](../README.zh-CN.md#dev) · [按操作查看请求和响应](../README.zh-CN.md#wire) · [English walkthrough](../README.md#dev)
+
+对照 [0.3.0 桥接合集](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.0/MiAXion-JAR-collection.zip)和公开 SDK 的 50 个 Java 顶层类型，按 dev.miaxion.bridge 下各 api 包限定名比较，排除内部类。不同加载器包含不同的平台注册类型。下表仅用于识别缺口，不判定二进制兼容性。
+
+| 平台 | 基础 Bridge | 与公开 SDK 同名 | 额外类型 |
+|---|---|---:|---:|
+| Forge 1.20.1 | 0.1.68 | 42 | 3 |
+| Fabric 1.20.1 | 0.1.38 | 42 | 3 |
+| Fabric 1.21.1 | 0.1.36 | 42 | 3 |
+| NeoForge 1.21.1 | 0.1.41 | 50 | 3 |
+| NeoForge 26.3 | 0.1.24 | 44 | 3 |
+
+五个平台均包含下列公开源码中缺少的类型。相对包名以 `dev.miaxion.bridge` 为根。
+
+- `action.api.ClientActionAudioOutput`
+- `extension.api.ContainerStockSource`
+- `recipe.api.RecipeWorkstations`
+
+需要它们的适配请先等待对应源码与签名核验。已有接口也应逐个核对目标宿主。协议、固定语料与两个接入 Skill 均不能凭 JAR 类名推断已同步。
+
 ## 公开材料状态
 
 | 材料 | 当前状态 | 外部作者现在能做什么 |
@@ -19,7 +41,7 @@
 | 独立附属示例 | [NeoForge 1.21.1 只读示例](../components/public-contracts/examples/neoforge-1.21.1-readonly/) 构建通过 | 可查看真实入口；游戏内注册与查询仍待验 |
 | 依赖与许可证 | [组件声明](../components/public-contracts/THIRD-PARTY-NOTICES.md) 已整合 | 区分运行、编译、测试依赖及工具链材料 |
 
-每项落地时更新真实路径、适用版本和验证范围，再将其标为可用。不要通过创建空 SDK／示例目录制造已公开的印象。
+如果只下载独立组件，请使用[组件自带的英文 Skill](../components/public-contracts/skills/bridge-mod-integration/SKILL.md)，保留组件内的相对目录。
 
 候选 `97290d36` 的交付记录与测试报告显示 Linux 独立构建、SDK／协议独立消费者及示例构建通过；Java 协议 336/336、C# 协议 265/265。Windows 独立构建和示例游戏实测未执行。接收审阅见 [整合记录](SOURCE-INTEGRATION.zh-CN.md)，原构建细节见 [验证记录](../components/public-contracts/docs/VALIDATION.zh-CN.md)。
 
