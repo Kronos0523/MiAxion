@@ -2,13 +2,13 @@
 
 ![TEST 0.3.0](images/build.svg) ![WINDOWS x64](images/os.svg) ![BRIDGE 5 platforms](images/bridge.svg) ![KNOWLEDGE 7 collections](images/packs.svg)
 
-**[简体中文](README.zh-CN.md)** · [Downloads](https://github.com/Kronos0523/MiAxion/releases/tag/v0.2.71) · [Installation guide in Chinese](docs/QUICKSTART.zh-CN.md) · [Report an issue](https://github.com/Kronos0523/MiAxion/issues)
+**[简体中文](README.zh-CN.md)** · [Downloads](https://github.com/Kronos0523/MiAxion/releases/tag/v0.3.0) · [Installation guide in Chinese](docs/QUICKSTART.zh-CN.md) · [Report an issue](https://github.com/Kronos0523/MiAxion/issues)
 
 An AI assistant for modded Minecraft. Ask about modpack guides, check recipes against your inventory, and talk to in-game characters by voice.
 
-**[Download the current 0.2.71 beta](https://github.com/Kronos0523/MiAxion/releases/tag/v0.2.71)** · [Package guide](docs/DOWNLOADS.zh-CN.md) · [Upgrade guide](docs/UPGRADE.zh-CN.md)
+**[Download 0.3.0 beta · Windows x64](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.0/MiAxion-0.3.0-test-win-x64.zip)** · [Package guide](docs/DOWNLOADS.zh-CN.md) · [Upgrade guide](docs/UPGRADE.zh-CN.md) · [SHA-256](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.0/SHA256SUMS.txt)
 
-> **0.3.0 preview** · The new client, extensions and R2 collections are not yet available for download.
+[Bridge & add-ons](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.0/MiAXion-JAR-collection.zip) · [SillyTavern](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.0/sillytavern-miaxion-0.3.0.zip) · [Factory Flow MCP](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.0/factory-flow-mcp-0.2.1-win-x64.zip)
 
 “What am I missing for this potion?” Look up the recipe in a knowledge pack, then check your character’s stats and inventory in a connected game. Follow up without repeating the item name. Live data depends on the installed adapters and permissions.
 
@@ -108,21 +108,26 @@ The assistant also suggested manual crafting was possible. The test confirmed on
 
 ## Get started
 
-Download the [0.2.71 Windows x64 client](https://github.com/Kronos0523/MiAxion/releases/download/v0.2.71/MiAXion-0.2.71-win-x64.zip), extract the full ZIP and run `client/MiAXion.exe`. Configure your own model service. Online providers may charge for requests and receive retrieved knowledge passages.
+Extract [MiAxion-0.3.0-test-win-x64.zip](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.0/MiAxion-0.3.0-test-win-x64.zip) and run `MiAxion/client/MiAxion.exe`. Back up your installation before upgrading. Migration from legacy `client/data` is unverified. Configure your own model service. Providers may charge for requests and receive retrieved passages.
+
+<details>
+<summary>Legacy knowledge downloads (0.2.0 / 0.2.71)</summary>
 
 [Chapter of Yuusha 3](https://github.com/Kronos0523/MiAxion/releases/download/v0.2.71/chapter-of-yuusha-3.zip) · [knowledge-packs](https://github.com/Kronos0523/MiAxion/releases/download/v0.2.0/knowledge-packs.zip) · [atm10](https://github.com/Kronos0523/MiAxion/releases/download/v0.2.0/atm10.zip) · [bmc2](https://github.com/Kronos0523/MiAxion/releases/download/v0.2.0/bmc2.zip) · [Create-Delight-Remake](https://github.com/Kronos0523/MiAxion/releases/download/v0.2.0/Create-Delight-Remake.zip) · [minecraft_zh](https://github.com/Kronos0523/MiAxion/releases/download/v0.2.0/minecraft_zh.zip) · [minecraft_en](https://github.com/Kronos0523/MiAxion/releases/download/v0.2.0/minecraft_en.zip)
 
-### Upcoming R2 collections for 0.3.0
+</details>
+
+### 0.3.0 R2 knowledge downloads
 
 | ZIP | Packs |
 |---|---:|
-| `atm10.zip` | 216 |
-| `bmc2.zip` | 306 |
-| `Chapter-of-Yuusha-3.zip` | 260 |
-| `Create-Delight-Remake.zip` | 319 |
-| `minecraft_en.zip` | 8 |
-| `minecraft_zh.zip` | 14 |
-| `七七和小翔修仙世界0.3.377.40.zip` | 151 |
+| [atm10.zip](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.0/atm10.zip) | 216 |
+| [bmc2.zip](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.0/bmc2.zip) | 306 |
+| [Chapter-of-Yuusha-3.zip](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.0/Chapter-of-Yuusha-3.zip) | 260 |
+| [Create-Delight-Remake.zip](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.0/Create-Delight-Remake.zip) | 319 |
+| [minecraft_en.zip](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.0/minecraft_en.zip) | 8 |
+| [minecraft_zh.zip](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.0/minecraft_zh.zip) | 14 |
+| [七七和小翔修仙世界 · Qiqi-Xiaoxiang-Xiuxian-0.3.377.40.zip](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.0/Qiqi-Xiaoxiang-Xiuxian-0.3.377.40.zip) | 151 |
 
 Gear Feast uses the filename `Create-Delight-Remake.zip`. The seven collections contain 1,274 entries including overlaps. The eight English vanilla volumes retain their original text, evidence and vectors, with updated chapter search hints and indexes.
 

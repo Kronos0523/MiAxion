@@ -2,13 +2,13 @@
 
 ![TEST 0.3.0](images/build.svg) ![WINDOWS x64](images/os.svg) ![BRIDGE 5 platforms](images/bridge.svg) ![KNOWLEDGE 7 collections](images/packs.svg)
 
-简体中文 · [English](README.md) · [发布与下载](https://github.com/Kronos0523/MiAxion/releases/tag/v0.2.71) · [安装与升级](docs/QUICKSTART.zh-CN.md) · [反馈问题](https://github.com/Kronos0523/MiAxion/issues)
+简体中文 · [English](README.md) · [发布与下载](https://github.com/Kronos0523/MiAxion/releases/tag/v0.3.0) · [安装与升级](docs/QUICKSTART.zh-CN.md) · [反馈问题](https://github.com/Kronos0523/MiAxion/issues)
 
 MiAxion 是面向 Minecraft 整合包玩家的 AI 助手。导入知识包就能查攻略、看出处、接着追问。连接游戏后，还能按当前配方核对背包缺料，用语音施法，或和绑定了独立音色的女仆聊天。
 
-**[下载当前公测版 0.2.71](https://github.com/Kronos0523/MiAxion/releases/tag/v0.2.71)** · [选择组件](docs/DOWNLOADS.zh-CN.md) · [升级指南](docs/UPGRADE.zh-CN.md)
+**[下载 0.3.0 测试版 · Windows x64](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.0/MiAxion-0.3.0-test-win-x64.zip)** · [选择组件](docs/DOWNLOADS.zh-CN.md) · [升级指南](docs/UPGRADE.zh-CN.md) · [SHA-256](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.0/SHA256SUMS.txt)
 
-> 以下为 **0.3.0 测试版预览**。新版主包、扩展和 R2 合集尚未开放下载。
+[游戏桥接与附属](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.0/MiAXion-JAR-collection.zip) · [SillyTavern](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.0/sillytavern-miaxion-0.3.0.zip) · [产线计算 MCP](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.0/factory-flow-mcp-0.2.1-win-x64.zip)
 
 “我想炼这炉丹，还缺什么？”先查丹方，再核对人物状态和背包。换了整合包，还可以追问“这个包里配方改了吗？”资料来自你选的知识包，实时信息取决于实例开放的查询能力。
 
@@ -110,21 +110,26 @@ MiAxion 是面向 Minecraft 整合包玩家的 AI 助手。导入知识包就能
 
 ## 第一次下载
 
-下载 [0.2.71 Windows x64 客户端](https://github.com/Kronos0523/MiAxion/releases/download/v0.2.71/MiAXion-0.2.71-win-x64.zip)，完整解压后运行 `client/MiAXion.exe`。请自行配置模型服务，在线服务可能收费。导入知识包后，相关资料可能随问题发送给所选模型。
+首次安装请完整解压 [MiAxion-0.3.0-test-win-x64.zip](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.0/MiAxion-0.3.0-test-win-x64.zip)，打开 `MiAxion/client/MiAxion.exe`。升级前请先看[备份与回退](docs/UPGRADE.zh-CN.md)。请自行配置模型服务，在线服务可能收费，检索片段可能发送给所选模型。
+
+<details>
+<summary>旧版知识包下载（0.2.0 / 0.2.71）</summary>
 
 [勇者之章3](https://github.com/Kronos0523/MiAxion/releases/download/v0.2.71/chapter-of-yuusha-3.zip) · [knowledge-packs](https://github.com/Kronos0523/MiAxion/releases/download/v0.2.0/knowledge-packs.zip) · [atm10](https://github.com/Kronos0523/MiAxion/releases/download/v0.2.0/atm10.zip) · [bmc2](https://github.com/Kronos0523/MiAxion/releases/download/v0.2.0/bmc2.zip) · [Create-Delight-Remake](https://github.com/Kronos0523/MiAxion/releases/download/v0.2.0/Create-Delight-Remake.zip) · [minecraft_zh](https://github.com/Kronos0523/MiAxion/releases/download/v0.2.0/minecraft_zh.zip) · [minecraft_en](https://github.com/Kronos0523/MiAxion/releases/download/v0.2.0/minecraft_en.zip)
 
-### 0.3.0 R2 知识合集预览（待发布）
+</details>
+
+### 0.3.0 R2 知识合集下载
 
 | ZIP | 子包数 |
 |---|---:|
-| `atm10.zip` | 216 |
-| `bmc2.zip` | 306 |
-| `Chapter-of-Yuusha-3.zip` | 260 |
-| `Create-Delight-Remake.zip` | 319 |
-| `minecraft_en.zip` | 8 |
-| `minecraft_zh.zip` | 14 |
-| `七七和小翔修仙世界0.3.377.40.zip` | 151 |
+| [atm10.zip](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.0/atm10.zip) | 216 |
+| [bmc2.zip](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.0/bmc2.zip) | 306 |
+| [Chapter-of-Yuusha-3.zip](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.0/Chapter-of-Yuusha-3.zip) | 260 |
+| [Create-Delight-Remake.zip](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.0/Create-Delight-Remake.zip) | 319 |
+| [minecraft_en.zip](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.0/minecraft_en.zip) | 8 |
+| [minecraft_zh.zip](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.0/minecraft_zh.zip) | 14 |
+| [七七和小翔修仙世界 · Qiqi-Xiaoxiang-Xiuxian-0.3.377.40.zip](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.0/Qiqi-Xiaoxiang-Xiuxian-0.3.377.40.zip) | 151 |
 
 齿轮盛宴沿用文件名 `Create-Delight-Remake.zip`。七套共 1,274 个成员位置，含跨合集重复。英文原版八卷沿用原文、证据和向量，本次更新章节检索提示与索引。
 
