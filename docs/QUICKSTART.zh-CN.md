@@ -1,10 +1,10 @@
-# MiAxion 0.3.12 · 安装与首次使用
+# MiAxion 0.3.14 · 安装与首次使用
 
-**从 0.3.2 升级**　先退出客户端和游戏，备份完整程序目录、数据与 mods。联动游戏时同时更新客户端和对应平台的基础 Bridge。原有十个附属内容未变，语音包 1.0.0 继续使用。
+**从 0.3.12 升级**　退出客户端和游戏，备份完整程序目录、数据与 mods。同步更新对应平台的基础 Bridge。Forge 1.20.1 按需更新女仆 0.1.12 和 DangoMusic 0.1.2，移出旧版。语音包 1.0.0 可沿用。
 
 **异常退出后**　启动时检查草稿和未保存的回答。只在允许保存且记录有效时尝试补存。遇到提示先到「设置 → 会话与数据」检查并重读。确认损坏后再考虑「备份并重建」，新库为空，原内容需用完好备份恢复或重新导入。
 
-仅 Forge 1.20.1 可选 [单独基础包](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.12/MiAXion-Bridge-mc1.20.1-forge-0.1.70-all.jar)，与合集内文件相同，二选一。
+仅 Forge 1.20.1 可选 [单独基础包](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.14/MiAXion-Bridge-mc1.20.1-forge-0.1.72-all.jar)，与合集内文件相同，二选一。
 
 游戏聊天栏读取默认关闭。在「工具与扩展 → 动作目录 → 读取动作目录」按需启用玩家公开聊天或未开放局域网的本地单人系统与模组消息。显示名与正文可能发送给获授权的模型，请先检查权限。第三方插件改写频道时可能误分类。
 
@@ -28,15 +28,15 @@
 
 二、目录速查（每行末尾是可选项）
 
-mc-1.20.1-forge    Java 17，Forge 47.2 至 48 之前，Bridge 0.1.70。JEI 15、compat、女仆。
+mc-1.20.1-forge    Java 17，Forge 47.2 至 48 之前，Bridge 0.1.72。JEI 15、compat、女仆、DangoMusic。
 
-mc-1.20.1-fabric   Java 17，Loader 0.16.14 起，Fabric API 0.92.7+1.20.1 起，Bridge 0.1.40。REI 12。
+mc-1.20.1-fabric   Java 17，Loader 0.16.14 起，Fabric API 0.92.7+1.20.1 起，Bridge 0.1.42。REI 12。
 
-mc-1.21.1-fabric   Java 21，Loader 0.16.14 起，Fabric API 0.116.1+1.21.1 起，Bridge 0.1.38。JEI 19。
+mc-1.21.1-fabric   Java 21，Loader 0.16.14 起，Fabric API 0.116.1+1.21.1 起，Bridge 0.1.40。JEI 19。
 
-mc-1.21.1-neoforge Java 21，NeoForge 21.1.238 至 21.2 之前，Bridge 0.1.43。JEI 19、compat、铁魔法、新生魔艺。
+mc-1.21.1-neoforge Java 21，NeoForge 21.1.238 至 21.2 之前，Bridge 0.1.45。JEI 19、compat、铁魔法、新生魔艺。
 
-mc-26.3-neoforge   Java 25，NeoForge 26.3.0.92 至 26.4 之前，Bridge 0.1.26。JEI 31。
+mc-26.3-neoforge   Java 25，NeoForge 26.3.0.92 至 26.4 之前，Bridge 0.1.28。JEI 31。
 
 这些是随包版本与依赖声明。选用适配该游戏版本的模组和前置，其他模组可能另有限制。
 
@@ -68,7 +68,7 @@ mc-26.3-neoforge   Java 25，NeoForge 26.3.0.92 至 26.4 之前，Bridge 0.1.26�
 
 只用一个档位，下载对应的 independent 独立 ZIP 即可。要装多个档位，先导入 shared-base，再导入同版本的 pack-extension。不要把这两套安装方式混在一起。
 
-语音运行包仍使用 1.0.0，已有可用安装无需因升级 0.3.12 重下。
+语音运行包仍使用 1.0.0，已有可用安装无需因升级 0.3.14 重下。
 
 语音运行包下载：https://pan.baidu.com/s/1Attd0pmh-a8Bm9AV95nrvg?pwd=9999
 
@@ -122,7 +122,7 @@ SillyTavern · 在酒馆调用游戏只读工具
 
 只用一个档位，下载对应的 independent 独立 ZIP 即可。要装多个档位，先导入 shared-base，再导入同版本的 pack-extension。不要把这两套安装方式混在一起。
 
-语音运行包仍使用 1.0.0，已有可用安装无需因升级 0.3.12 重下。
+语音运行包仍使用 1.0.0，已有可用安装无需因升级 0.3.14 重下。
 
 语音运行包下载：https://pan.baidu.com/s/1Attd0pmh-a8Bm9AV95nrvg?pwd=9999
 

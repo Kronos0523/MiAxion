@@ -1,26 +1,26 @@
 ![MiAxion](images/banner.png)
 
-![TEST 0.3.12](images/build.svg) ![WINDOWS x64](images/os.svg) ![BRIDGE 5 platforms](images/bridge.svg) ![KNOWLEDGE 7 collections](images/packs.svg)
+![TEST 0.3.14](images/build.svg) ![WINDOWS x64](images/os.svg) ![BRIDGE 5 platforms](images/bridge.svg) ![KNOWLEDGE 7 collections](images/packs.svg)
 
-**[简体中文](README.zh-CN.md)** · [Downloads](https://github.com/Kronos0523/MiAxion/releases/tag/v0.3.12) · [Installation guide in Chinese](docs/QUICKSTART.zh-CN.md) · [Report an issue](https://github.com/Kronos0523/MiAxion/issues)
+**[简体中文](README.zh-CN.md)** · [Downloads](https://github.com/Kronos0523/MiAxion/releases/tag/v0.3.14) · [Installation guide in Chinese](docs/QUICKSTART.zh-CN.md) · [Report an issue](https://github.com/Kronos0523/MiAxion/issues)
 
 An AI assistant for modded Minecraft. Ask about modpack guides, check recipes against your inventory, and talk to in-game characters by voice.
 
 [Try it in game](#play) · [Loader matrix](#mods) · [Characters & speech](#voices) · [External tools](#tools) · [Build an add-on](#dev) · [Protocol examples](#wire) · [Troubleshooting](#fix)
 
-**[Download 0.3.12 beta · Windows x64](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.12/MiAxion-0.3.12-test-win-x64.zip)** · [Package guide](docs/DOWNLOADS.zh-CN.md) · [Upgrade guide](docs/UPGRADE.zh-CN.md) · [SHA-256](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.12/SHA256SUMS.txt)
+**[Download 0.3.14 beta · Windows x64](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.14/MiAxion-0.3.14-test-win-x64.zip)** · [Package guide](docs/DOWNLOADS.zh-CN.md) · [Upgrade guide](docs/UPGRADE.zh-CN.md) · [SHA-256](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.14/SHA256SUMS.txt)
 
-**Upgrading from 0.3.2**　Close the app and game, then back up the entire installation, data and mods. Update the client and the matching base Bridge together. Keep your existing ten optional add-ons as applicable and speech packs 1.0.0.
+**Upgrading from 0.3.12** Close the client and game. Back up the installation, data and mods. Replace the matching base Bridge. On Forge 1.20.1 replace optional Maid and DangoMusic adapters with 0.1.12 and 0.1.2 respectively. Keep speech packs 1.0.0.
 
 **After an interruption**　Check restored drafts and pending replies. Recovery depends on saving being enabled and valid local records. Check data and retry reading before rebuilding. Rebuilding starts an empty database. Restore lost content from a good backup or reimport it.
 
-Forge 1.20.1 only · [Standalone base JAR](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.12/MiAXion-Bridge-mc1.20.1-forge-0.1.70-all.jar). Skip this file if using the collection.
+Forge 1.20.1 only · [Standalone base JAR](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.14/MiAXion-Bridge-mc1.20.1-forge-0.1.72-all.jar). Skip this file if using the collection.
 
 Game chat reading is off by default. In Tools & Extensions → Action catalog, load the catalog and select public chat or local single-player system messages. Check model permissions before sharing names or messages. Plugins may mislabel channels.
 
 SillyTavern, Factory Flow and knowledge packs · [0.3.0 checksums](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.0/SHA256SUMS.txt)
 
-[Bridge & add-ons](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.12/MiAXion-JAR-collection.zip) · [SillyTavern](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.0/sillytavern-miaxion-0.3.0.zip) · [Factory Flow MCP](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.0/factory-flow-mcp-0.2.1-win-x64.zip)
+[Bridge & add-ons](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.14/MiAXion-JAR-collection.zip) · [SillyTavern](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.14/sillytavern-miaxion.zip) · [Factory Flow MCP](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.0/factory-flow-mcp-0.2.1-win-x64.zip)
 
 “What am I missing for this potion?” Look up the recipe in a knowledge pack, then check your character’s stats and inventory in a connected game. Follow up without repeating the item name. Live data depends on the installed adapters and permissions.
 
@@ -144,7 +144,7 @@ Preview a voice, save it with a character and link the character to a maid in a 
 
 ### Choose your extensions
 
-- **Minecraft Bridge** ships 15 JARs across Forge 1.20.1, Fabric 1.20.1 and 1.21.1, and NeoForge 1.21.1 and 26.3. Install one matching Bridge and the add-ons you need. Check the upgrade guide before replacing older cultivation or Mekanism adapters with compat.
+- **Minecraft Bridge** ships 16 JARs across Forge 1.20.1, Fabric 1.20.1 and 1.21.1, and NeoForge 1.21.1 and 26.3. Install one matching Bridge and the add-ons you need. Check the upgrade guide before replacing older cultivation or Mekanism adapters with compat.
 - **SillyTavern** brings authorized read-only game queries into single-character chats using your existing model and character. The model must support function calling.
 - **Factory Flow MCP** calculates theoretical throughput locally from recipe quantities, cycle times and machine counts. Actual output depends on power, supply and bottlenecks.
 
@@ -195,7 +195,7 @@ The assistant also suggested manual crafting was possible. The test confirmed on
 
 ## Get started
 
-Extract [MiAxion-0.3.12-test-win-x64.zip](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.12/MiAxion-0.3.12-test-win-x64.zip) and run `MiAxion/client/MiAxion.exe`. Back up your installation before upgrading. Migration from legacy `client/data` is unverified. Configure your own model service. Providers may charge for requests and receive retrieved passages.
+Extract [MiAxion-0.3.14-test-win-x64.zip](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.14/MiAxion-0.3.14-test-win-x64.zip) and run `MiAxion/client/MiAxion.exe`. Back up your installation before upgrading. Migration from legacy `client/data` is unverified. Configure your own model service. Providers may charge for requests and receive retrieved passages.
 
 <details>
 <summary>Legacy knowledge downloads (0.2.0 / 0.2.71)</summary>
@@ -225,7 +225,7 @@ Gear Feast uses the filename `Create-Delight-Remake.zip`. The seven collections 
 
 ## Match one instance to one set of files
 
-Check the Minecraft version, loader and instance folder in your launcher. Close the game, extract the [JAR collection](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.12/MiAXion-JAR-collection.zip) and open one matching folder under `mods`. Copy one JAR from `base` and selected JARs from `addons` into that game client’s `mods` directory. Install the target mods and dependencies separately.
+Check the Minecraft version, loader and instance folder in your launcher. Close the game, extract the [JAR collection](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.14/MiAXion-JAR-collection.zip) and open one matching folder under `mods`. Copy one JAR from `base` and selected JARs from `addons` into that game client’s `mods` directory. Install the target mods and dependencies separately.
 
 | Folder | Java | Loader and API | Recipe browser |
 |---|---:|---|---|
@@ -239,20 +239,21 @@ Check the Minecraft version, loader and instance folder in your launcher. Close 
 
 | File in archive | Purpose |
 |---|---|
-| `MiAXion-Bridge-mc1.20.1-fabric-0.1.40.jar` | Base connection and pairing |
+| `MiAXion-Bridge-mc1.20.1-fabric-0.1.42.jar` | Base connection and pairing |
 | `MiAXion-Addon-rei-mc1.20.1-fabric-0.1.16.jar` | REI recipes and uses |
-| `MiAXion-Bridge-mc1.20.1-forge-0.1.70-all.jar` | Base connection and pairing |
+| `MiAXion-Bridge-mc1.20.1-forge-0.1.72-all.jar` | Base connection and pairing |
 | `MiAXion-Addon-compat-mc1.20.1-forge-0.1.4.jar` | Xiaoxiang cultivation and Mekanism |
 | `MiAXion-Addon-jei-mc1.20.1-forge-0.1.9.jar` | JEI recipes and uses |
-| `MiAXion-Addon-touhou-maid-mc1.20.1-forge-0.1.10.jar` | Touhou Little Maid 1.5.x entities |
-| `MiAXion-Bridge-mc1.21.1-fabric-0.1.38.jar` | Base connection and pairing |
+| `MiAXion-Addon-touhou-maid-mc1.20.1-forge-0.1.12.jar` | Touhou Little Maid 1.5.x entities |
+| `MiAXion-Addon-dangomusic-mc1.20.1-forge-0.1.2.jar` | DangoMusic 1.7.5 local playback controls |
+| `MiAXion-Bridge-mc1.21.1-fabric-0.1.40.jar` | Base connection and pairing |
 | `MiAXion-Addon-jei-mc1.21.1-fabric-0.1.6.jar` | JEI recipes and uses |
-| `MiAXion-Bridge-mc1.21.1-neoforge-0.1.43.jar` | Base connection and pairing |
+| `MiAXion-Bridge-mc1.21.1-neoforge-0.1.45.jar` | Base connection and pairing |
 | `MiAXion-Addon-ars-nouveau-mc1.21.1-neoforge-0.1.3.jar` | Ars Nouveau spell pages |
 | `MiAXion-Addon-compat-mc1.21.1-neoforge-0.1.4.jar` | Mekanism |
 | `MiAXion-Addon-irons-spellbooks-mc1.21.1-neoforge-0.1.5.jar` | Iron’s Spells ’n Spellbooks actions |
 | `MiAXion-Addon-jei-mc1.21.1-neoforge-0.1.13.jar` | JEI recipes and uses |
-| `MiAXion-Bridge-mc26.3-neoforge-0.1.26.jar` | Base connection and pairing |
+| `MiAXion-Bridge-mc26.3-neoforge-0.1.28.jar` | Base connection and pairing |
 | `MiAXion-Addon-jei-mc26.3-neoforge-0.1.7.jar` | JEI recipes and uses |
 
 ### Four checks for the first connection
@@ -346,7 +347,7 @@ This assumes no buffers, random yields or downtime. The calculator works on supp
 
 ### Know which revision you are building against
 
-**The public code is still the first release snapshot.** The 0.3.12 client uses the 0.3.12 Bridge collection. The [SDK sources](components/public-contracts/src/mod/bridge-extension-api/) map to `3aa5af2b` in the [source manifest](components/public-contracts/docs/source-map.json). All five 0.3.12 base JARs contain `ClientActionAudioOutput`, `ContainerStockSource` and `RecipeWorkstations`. The published SDK lacks these types. Avoid depending on them for now. Matching names still require signature and runtime checks.
+**The public code is still the first release snapshot.** The 0.3.14 client uses the 0.3.14 Bridge collection. The [SDK sources](components/public-contracts/src/mod/bridge-extension-api/) map to `3aa5af2b` in the [source manifest](components/public-contracts/docs/source-map.json). All five 0.3.12 base JARs contain `ClientActionAudioOutput`, `ContainerStockSource` and `RecipeWorkstations`. The published SDK lacks these types. Avoid depending on them for now. Matching names still require signature and runtime checks.
 
 | Identifier | Where it applies |
 |---|---|
@@ -355,7 +356,7 @@ This assumes no buffers, random yields or downtime. The calculator works on supp
 | `miaxion-bridge-recipe-api-0.1.9.jar` | Recipe subset |
 | `BridgeExtension.API_MAJOR = 1` | Read-only SPI registration |
 | `1.0` | Example capability version, tracked separately from the envelope |
-| `0.1.43` | Bundled NeoForge 1.21.1 base Bridge |
+| `0.1.45` | Bundled NeoForge 1.21.1 base Bridge |
 
 ### 1　Build from a clean checkout
 

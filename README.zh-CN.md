@@ -1,26 +1,26 @@
 ![MiAxion](images/banner.png)
 
-![TEST 0.3.12](images/build.svg) ![WINDOWS x64](images/os.svg) ![BRIDGE 5 platforms](images/bridge.svg) ![KNOWLEDGE 7 collections](images/packs.svg)
+![TEST 0.3.14](images/build.svg) ![WINDOWS x64](images/os.svg) ![BRIDGE 5 platforms](images/bridge.svg) ![KNOWLEDGE 7 collections](images/packs.svg)
 
-简体中文 · [English](README.md) · [发布与下载](https://github.com/Kronos0523/MiAxion/releases/tag/v0.3.12) · [安装与升级](docs/QUICKSTART.zh-CN.md) · [反馈问题](https://github.com/Kronos0523/MiAxion/issues)
+简体中文 · [English](README.md) · [发布与下载](https://github.com/Kronos0523/MiAxion/releases/tag/v0.3.14) · [安装与升级](docs/QUICKSTART.zh-CN.md) · [反馈问题](https://github.com/Kronos0523/MiAxion/issues)
 
 MiAxion 是面向 Minecraft 整合包玩家的 AI 助手。导入知识包就能查攻略、看出处、接着追问。连接游戏后，还能按当前配方核对背包缺料，用语音施法，或和绑定了独立音色的女仆聊天。
 
 [玩法实验室](#play) · [平台选型](#mods) · [角色与语音](#voices) · [外部工具](#tools) · [开发者接入](#dev) · [接口实例](#wire) · [排障](#fix)
 
-**[下载 0.3.12 测试版 · Windows x64](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.12/MiAxion-0.3.12-test-win-x64.zip)** · [选择组件](docs/DOWNLOADS.zh-CN.md) · [升级指南](docs/UPGRADE.zh-CN.md) · [SHA-256](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.12/SHA256SUMS.txt)
+**[下载 0.3.14 测试版 · Windows x64](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.14/MiAxion-0.3.14-test-win-x64.zip)** · [选择组件](docs/DOWNLOADS.zh-CN.md) · [升级指南](docs/UPGRADE.zh-CN.md) · [SHA-256](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.14/SHA256SUMS.txt)
 
-**从 0.3.2 升级**　先退出客户端和游戏，备份完整程序目录、数据与 mods。联动游戏时同时更新客户端和对应平台的基础 Bridge。原有十个附属内容未变，语音包 1.0.0 继续使用。
+**从 0.3.12 升级**　退出客户端和游戏，备份完整程序目录、数据与 mods。同步更新对应平台的基础 Bridge。Forge 1.20.1 按需更新女仆 0.1.12 和 DangoMusic 0.1.2，移出旧版。语音包 1.0.0 可沿用。
 
 **异常退出后**　启动时检查草稿和未保存的回答。只在允许保存且记录有效时尝试补存。遇到提示先到「设置 → 会话与数据」检查并重读。确认损坏后再考虑「备份并重建」，新库为空，原内容需用完好备份恢复或重新导入。
 
-仅 Forge 1.20.1 可选 [单独基础包](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.12/MiAXion-Bridge-mc1.20.1-forge-0.1.70-all.jar)，与合集内文件相同，二选一。
+仅 Forge 1.20.1 可选 [单独基础包](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.14/MiAXion-Bridge-mc1.20.1-forge-0.1.72-all.jar)，与合集内文件相同，二选一。
 
 游戏聊天栏读取默认关闭。在「工具与扩展 → 动作目录 → 读取动作目录」按需启用玩家公开聊天或未开放局域网的本地单人系统与模组消息。显示名与正文可能发送给获授权的模型，请先检查权限。第三方插件改写频道时可能误分类。
 
 酒馆、产线 MCP 与知识包沿用 [0.3.0 校验清单](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.0/SHA256SUMS.txt)
 
-[游戏桥接与附属](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.12/MiAXion-JAR-collection.zip) · [SillyTavern](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.0/sillytavern-miaxion-0.3.0.zip) · [产线计算 MCP](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.0/factory-flow-mcp-0.2.1-win-x64.zip)
+[游戏桥接与附属](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.14/MiAXion-JAR-collection.zip) · [SillyTavern](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.14/sillytavern-miaxion.zip) · [产线计算 MCP](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.0/factory-flow-mcp-0.2.1-win-x64.zip)
 
 “我想炼这炉丹，还缺什么？”先查丹方，再核对人物状态和背包。换了整合包，还可以追问“这个包里配方改了吗？”资料来自你选的知识包，实时信息取决于实例开放的查询能力。
 
@@ -146,7 +146,7 @@ MiAxion 是面向 Minecraft 整合包玩家的 AI 助手。导入知识包就能
 
 ### 按玩法选择扩展
 
-- **游戏桥接**覆盖 Forge 1.20.1、Fabric 1.20.1／1.21.1、NeoForge 1.21.1／26.3。五个平台共 15 个 JAR，每个实例只装对应的基础桥接和所需附属。新版 compat 整合了部分修仙和 Mekanism 查询，升级前请看安装说明。
+- **游戏桥接**覆盖 Forge 1.20.1、Fabric 1.20.1／1.21.1、NeoForge 1.21.1／26.3。五个平台共 16 个 JAR，每个实例只装对应的基础桥接和所需附属。新版 compat 整合了部分修仙和 Mekanism 查询，升级前请看安装说明。
 - **SillyTavern** 可以沿用酒馆里的角色、模型和会话，在单人聊天中调用已授权的游戏只读工具。需要支持函数调用的模型。
 - **产线计算 MCP** 可以根据配方、耗时和机器数在本地计算理论产量。试试问“每台机器每五秒出两个铁锭，三台满负荷跑一分钟能出多少？”实际产量还受供料、能源和堵塞影响。
 
@@ -197,7 +197,7 @@ MiAxion 是面向 Minecraft 整合包玩家的 AI 助手。导入知识包就能
 
 ## 第一次下载
 
-首次安装请完整解压 [MiAxion-0.3.12-test-win-x64.zip](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.12/MiAxion-0.3.12-test-win-x64.zip)，打开 `MiAxion/client/MiAxion.exe`。升级前请先看[备份与回退](docs/UPGRADE.zh-CN.md)。请自行配置模型服务，在线服务可能收费，检索片段可能发送给所选模型。
+首次安装请完整解压 [MiAxion-0.3.14-test-win-x64.zip](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.14/MiAxion-0.3.14-test-win-x64.zip)，打开 `MiAxion/client/MiAxion.exe`。升级前请先看[备份与回退](docs/UPGRADE.zh-CN.md)。请自行配置模型服务，在线服务可能收费，检索片段可能发送给所选模型。
 
 <details>
 <summary>旧版知识包下载（0.2.0 / 0.2.71）</summary>
@@ -227,7 +227,7 @@ MiAxion 是面向 Minecraft 整合包玩家的 AI 助手。导入知识包就能
 
 ## 对照实例挑组件
 
-从启动器查看 Minecraft 版本、加载器和实例目录。退出游戏，解压 [JAR 合集](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.12/MiAXion-JAR-collection.zip)，在 `mods` 下只打开一行对应的目录。把 `base` 中一个 JAR 和所选 `addons` 中的 JAR 放进该游戏客户端的 `mods` 根目录。目标模组与前置另装。
+从启动器查看 Minecraft 版本、加载器和实例目录。退出游戏，解压 [JAR 合集](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.14/MiAXion-JAR-collection.zip)，在 `mods` 下只打开一行对应的目录。把 `base` 中一个 JAR 和所选 `addons` 中的 JAR 放进该游戏客户端的 `mods` 根目录。目标模组与前置另装。
 
 | 目录 | Java | 加载器与 API | 配方浏览器 |
 |---|---:|---|---|
@@ -241,20 +241,21 @@ MiAxion 是面向 Minecraft 整合包玩家的 AI 助手。导入知识包就能
 
 | 组件文件 | 用途 |
 |---|---|
-| `MiAXion-Bridge-mc1.20.1-fabric-0.1.40.jar` | 基础连接与配对 |
+| `MiAXion-Bridge-mc1.20.1-fabric-0.1.42.jar` | 基础连接与配对 |
 | `MiAXion-Addon-rei-mc1.20.1-fabric-0.1.16.jar` | 接入 REI 配方和用途 |
-| `MiAXion-Bridge-mc1.20.1-forge-0.1.70-all.jar` | 基础连接与配对 |
+| `MiAXion-Bridge-mc1.20.1-forge-0.1.72-all.jar` | 基础连接与配对 |
 | `MiAXion-Addon-compat-mc1.20.1-forge-0.1.4.jar` | 小翔修仙、Mekanism |
 | `MiAXion-Addon-jei-mc1.20.1-forge-0.1.9.jar` | 接入 JEI 配方和用途 |
-| `MiAXion-Addon-touhou-maid-mc1.20.1-forge-0.1.10.jar` | 东方女仆 1.5.x 实体联动 |
-| `MiAXion-Bridge-mc1.21.1-fabric-0.1.38.jar` | 基础连接与配对 |
+| `MiAXion-Addon-touhou-maid-mc1.20.1-forge-0.1.12.jar` | 东方女仆 1.5.x 实体联动 |
+| `MiAXion-Addon-dangomusic-mc1.20.1-forge-0.1.2.jar` | DangoMusic 1.7.5 本地播放控制 |
+| `MiAXion-Bridge-mc1.21.1-fabric-0.1.40.jar` | 基础连接与配对 |
 | `MiAXion-Addon-jei-mc1.21.1-fabric-0.1.6.jar` | 接入 JEI 配方和用途 |
-| `MiAXion-Bridge-mc1.21.1-neoforge-0.1.43.jar` | 基础连接与配对 |
+| `MiAXion-Bridge-mc1.21.1-neoforge-0.1.45.jar` | 基础连接与配对 |
 | `MiAXion-Addon-ars-nouveau-mc1.21.1-neoforge-0.1.3.jar` | 新生魔艺法术页 |
 | `MiAXion-Addon-compat-mc1.21.1-neoforge-0.1.4.jar` | Mekanism |
 | `MiAXion-Addon-irons-spellbooks-mc1.21.1-neoforge-0.1.5.jar` | 铁魔法动作 |
 | `MiAXion-Addon-jei-mc1.21.1-neoforge-0.1.13.jar` | 接入 JEI 配方和用途 |
-| `MiAXion-Bridge-mc26.3-neoforge-0.1.26.jar` | 基础连接与配对 |
+| `MiAXion-Bridge-mc26.3-neoforge-0.1.28.jar` | 基础连接与配对 |
 | `MiAXion-Addon-jei-mc26.3-neoforge-0.1.7.jar` | 接入 JEI 配方和用途 |
 
 ### 第一次连接，按顺序检查四个信号
@@ -348,7 +349,7 @@ MiAxion 是面向 Minecraft 整合包玩家的 AI 助手。导入知识包就能
 
 ### 先把版本对齐
 
-**公开代码仍是首次发布时的快照。** 0.3.12 客户端配套 0.3.12 桥接合集。当前 [SDK 源码](components/public-contracts/src/mod/bridge-extension-api/) 对应[清单](components/public-contracts/docs/source-map.json)中的 `3aa5af2b`。五个 0.3.12 基础 JAR 都能找到 `ClientActionAudioOutput`、`ContainerStockSource` 和 `RecipeWorkstations`，该公开 SDK 没有这三个类型。新项目先避开这些依赖。类名相同也要另外验证签名和运行行为。
+**公开代码仍是首次发布时的快照。** 0.3.14 客户端配套 0.3.14 桥接合集。当前 [SDK 源码](components/public-contracts/src/mod/bridge-extension-api/) 对应[清单](components/public-contracts/docs/source-map.json)中的 `3aa5af2b`。五个 0.3.12 基础 JAR 都能找到 `ClientActionAudioOutput`、`ContainerStockSource` 和 `RecipeWorkstations`，该公开 SDK 没有这三个类型。新项目先避开这些依赖。类名相同也要另外验证签名和运行行为。
 
 | 版本标识 | 在哪里用 |
 |---|---|
@@ -357,7 +358,7 @@ MiAxion 是面向 Minecraft 整合包玩家的 AI 助手。导入知识包就能
 | `miaxion-bridge-recipe-api-0.1.9.jar` | 配方子集 |
 | `BridgeExtension.API_MAJOR = 1` | 只读 SPI 注册时核对 |
 | `1.0` | 本例能力版本，单独跟踪协议封装版本 |
-| `0.1.43` | 本次 NeoForge 1.21.1 基础 Bridge |
+| `0.1.45` | 本次 NeoForge 1.21.1 基础 Bridge |
 
 ### 1　从干净检出构建
 
