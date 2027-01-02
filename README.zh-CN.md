@@ -18,7 +18,7 @@ MiAxion 是面向 Minecraft 整合包玩家的 AI 助手。导入知识包就能
 
 游戏聊天栏读取默认关闭。在「工具与扩展 → 动作目录 → 读取动作目录」按需启用玩家公开聊天或未开放局域网的本地单人系统与模组消息。显示名与正文可能发送给获授权的模型，请先检查权限。第三方插件改写频道时可能误分类。
 
-酒馆、产线 MCP 与知识包沿用 [0.3.0 校验清单](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.0/SHA256SUMS.txt)
+酒馆扩展使用本版校验清单。产线 MCP 与知识包沿用 [0.3.0 校验清单](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.0/SHA256SUMS.txt)
 
 [游戏桥接与附属](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.14/MiAXion-JAR-collection.zip) · [SillyTavern](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.14/sillytavern-miaxion.zip) · [产线计算 MCP](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.0/factory-flow-mcp-0.2.1-win-x64.zip)
 

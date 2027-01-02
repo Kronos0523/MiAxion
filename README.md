@@ -18,7 +18,7 @@ Forge 1.20.1 only · [Standalone base JAR](https://github.com/Kronos0523/MiAxion
 
 Game chat reading is off by default. In Tools & Extensions → Action catalog, load the catalog and select public chat or local single-player system messages. Check model permissions before sharing names or messages. Plugins may mislabel channels.
 
-SillyTavern, Factory Flow and knowledge packs · [0.3.0 checksums](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.0/SHA256SUMS.txt)
+Use the current checksums for SillyTavern. Factory Flow and knowledge packs · [0.3.0 checksums](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.0/SHA256SUMS.txt)
 
 [Bridge & add-ons](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.14/MiAXion-JAR-collection.zip) · [SillyTavern](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.14/sillytavern-miaxion.zip) · [Factory Flow MCP](https://github.com/Kronos0523/MiAxion/releases/download/v0.3.0/factory-flow-mcp-0.2.1-win-x64.zip)
 
